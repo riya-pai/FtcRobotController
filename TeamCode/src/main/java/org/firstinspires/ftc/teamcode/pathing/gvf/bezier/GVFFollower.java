@@ -41,7 +41,6 @@ import org.firstinspires.ftc.teamcode.pathing.util.Vector2D;
 import org.firstinspires.ftc.teamcode.robot.RobotHardware;
 import org.firstinspires.ftc.teamcode.util.controlaid.custompid.CustomPIDController;
 import org.firstinspires.ftc.teamcode.util.controlaid.custompid.CustomPIDTriplet;
-import org.firstinspires.ftc.teamcode.util.debug.Drawing;
 import org.firstinspires.ftc.teamcode.util.sensoraid.Sensors;
 
 import java.util.ArrayList;

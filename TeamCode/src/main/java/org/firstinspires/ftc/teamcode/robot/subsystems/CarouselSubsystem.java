@@ -1,7 +1,5 @@
 package org.firstinspires.ftc.teamcode.robot.subsystems;
 
-import static org.firstinspires.ftc.teamcode.robot.Globals.TeamColor.NONE;
-
 import com.qualcomm.robotcore.hardware.AnalogInput;
 import com.qualcomm.robotcore.hardware.CRServo;
 import com.qualcomm.robotcore.hardware.DcMotorEx;
@@ -18,7 +16,6 @@ import org.firstinspires.ftc.teamcode.util.actuator.ServoActuator;
 import org.firstinspires.ftc.teamcode.util.controlaid.custompid.CustomPIDController;
 import org.firstinspires.ftc.teamcode.util.controlaid.custompid.CustomPIDTriplet;
 import org.firstinspires.ftc.teamcode.util.hardware.fixedlibstuff.AbsoluteAnalogEncoder;
-import org.firstinspires.ftc.teamcode.util.hardware.fixedlibstuff.WRevColorSensor;
 import org.firstinspires.ftc.teamcode.util.hardware.fixedlibstuff.WServo;
 import org.firstinspires.ftc.teamcode.util.sensoraid.SensorValues;
 import org.firstinspires.ftc.teamcode.util.sensoraid.Sensors;
